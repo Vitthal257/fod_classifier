@@ -1,0 +1,9 @@
+names:
+- bottle_cap
+- rock
+- screw
+nc: 3
+path: C:\Users\heyvi\OneDrive\Desktop\github\classifier\yolo_dataset
+test: images/test
+train: images/train
+val: images/val
